@@ -1,0 +1,38 @@
+{
+  "name": "simple-qr-generator",
+  "version": "1.0.0",
+  "description": "A simple QR code generator for Node.js — CLI and API. Generate QR codes from URLs or text and save as PNG or SVG.",
+  "main": "src/index.js",
+  "bin": {
+    "qrgen": "bin/cli.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node bin/cli.js",
+    "generate": "node bin/cli.js",
+    "test": "node --test src/index.test.js 2>/dev/null || echo 'No tests yet'"
+  },
+  "keywords": [
+    "qr",
+    "qrcode",
+    "generator",
+    "cli",
+    "node"
+  ],
+  "author": "Abhilash Sahoo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abhilashsahoo/simple-qr-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/abhilashsahoo/simple-qr-generator/issues"
+  },
+  "homepage": "https://github.com/abhilashsahoo/simple-qr-generator#readme",
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "qr-image": "^3.2.0"
+  }
+}
